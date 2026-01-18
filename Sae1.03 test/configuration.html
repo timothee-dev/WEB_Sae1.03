@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAE1.03 - Configuration Machine</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .config-card {
+            transition: transform 0.3s ease;
+        }
+        .config-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">SAE1.03 WEB</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">Choix de la machine</a>
+                <a class="nav-link" href="installation.html">Installation</a>
+                <a class="nav-link active" href="configuration.html">Configuration</a>
+                 <a class="nav-link" href="serveur.html">Serveur Web</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold">Configuration de la Machine Virtuelle</h1>
+            <p class="lead text-secondary">Paramétrage de la machine Ubuntu dans VirtualBox</p>
+        </div>
+
+        <section class="row justify-content-center mb-5">
+            <div class="col-lg-8">
+                <div class="card config-card shadow-lg border-0">
+                    <div class="row g-0">
+                        <div class="col-md-5">
+                            <img src="img/Paramétrage.png" alt="Paramétrage VirtualBox" class="img-fluid rounded-start h-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body p-4">
+                                <h3 class="card-title mb-3">Paramétrage</h3>
+                                <p class="card-text">
+                                    Configuration des ressources de la machine virtuelle :
+                                </p>
+                                <div class="bg-light p-3 rounded">
+                                    <div class="row text-center">
+                                        <div class="col-6">
+                                            <div class="p-2">
+                                                <h4 class="text-primary">6 GB</h4>
+                                                <small>Mémoire RAM</small>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="p-2">
+                                                <h4 class="text-primary">40 GB</h4>
+                                                <small>Stockage</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="card-text mt-3">
+                                    J'ai alloué <strong>6GB de RAM</strong> pour que la machine soit assez puissante 
+                                    et <strong>40GB de stockage</strong> pour avoir assez de place pour les installations.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row justify-content-center mb-5">
+            <div class="col-lg-8">
+                <div class="card config-card shadow-lg border-0">
+                    <div class="row g-0">
+                        <div class="col-md-5 order-md-2">
+                            <img src="img/Clavier.png" alt="Configuration clavier" class="img-fluid rounded-end h-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-7 order-md-1">
+                            <div class="card-body p-4">
+                                <h3 class="card-title mb-3">Configuration Clavier</h3>
+                                <p class="card-text">
+                                    Je suis allé dans les paramètres du clavier pour le mettre en français (AZERTY).
+                                </p>
+                                <div class="alert alert-info">
+                                    <h6 class="alert-heading">Étapes :</h6>
+                                    <ol class="mb-0">
+                                        <li>Ouvrir les Paramètres système</li>
+                                        <li>Aller dans "Région et Langue"</li>
+                                        <li>Ajouter la source de saisie "Français"</li>
+                                        <li>Sélectionner "Français (AZERTY)"</li>
+                                    </ol>
+                                </div>
+                                <p class="card-text mt-2">
+                                    Cette configuration est essentielle pour une utilisation confortable 
+                                    avec un clavier physique français.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row justify-content-center mb-5">
+            <div class="col-lg-8">
+                <div class="card config-card shadow-lg border-0">
+                    <div class="row g-0">
+                        <div class="col-md-5">
+                            <img src="img/Session.png" alt="Session Ubuntu" class="img-fluid rounded-start h-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body p-4">
+                                <h3 class="card-title mb-3">Session Ubuntu</h3>
+                                <p class="card-text">
+                                    Après avoir effectué les étapes de l'installation d'Ubuntu dans VirtualBox, 
+                                    voici ma session active.
+                                </p>
+                                <div class="bg-success text-white p-3 rounded mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <div class="me-3">
+                                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <strong>Session active</strong> - Ubuntu est correctement installé et configuré
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="card-text">
+                                    La machine virtuelle est maintenant prête à être utilisée pour 
+                                    le développement et l'administration système.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<div class="row mt-5">
+    <div class="col-12 text-center">
+        <div class="btn-group" role="group">
+            <a href="installation.html" class="btn btn-outline-dark px-4 py-2">
+                ← Retour à l'installation
+            </a>
+            <a href="serveur.html" class="btn btn-dark px-4 py-2">  
+                Serveur web →
+            </a>
+        </div>
+    </div>
+</div>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">SAE1.03 web</p>
+            <small>Tous droits réservés &copy; 2025</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

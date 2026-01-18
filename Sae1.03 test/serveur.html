@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAE1.03 - Serveur Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">SAE1.03 WEB</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">Choix</a>
+                <a class="nav-link" href="installation.html">Installation</a>
+                <a class="nav-link" href="configuration.html">Configuration</a>
+                <a class="nav-link active" href="serveur.html">Serveur Web</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="text-center mb-4">Serveur Web</h1>
+
+        <div class="text-center mb-5">
+            <div class="card mx-auto border-0 shadow-sm" style="max-width: 800px;">
+                <img src="img/Apache2.png" alt="Apache2" class="img-fluid p-3">
+                <div class="card-body">
+                    <h4>Installation d'Apache2</h4>
+                    <p class="mb-0">
+                        J'effectue la commande pour installer apache2
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mb-5">
+            <div class="card mx-auto border-0 shadow-sm" style="max-width: 800px;">
+                <img src="img/ip_apache2.png" alt="IP Apache2" class="img-fluid p-3">
+                <div class="card-body">
+                    <h4>Adresse IP du serveur</h4>
+                    <p class="mb-0">
+                        J'utilise cette commande pour savoir l'ipnet de mon serveur web 
+                        et avec cette ip je pourrai me connecter en faisant http://IP_du_serveur
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mb-5">
+            <div class="card mx-auto border-0 shadow-sm" style="max-width: 800px;">
+                <img src="img/WIFI_PAR_PONT.png" alt="Réseau Pont" class="img-fluid p-3">
+                <div class="card-body">
+                    <h4>Configuration réseau</h4>
+                    <p class="mb-0">
+                        Pour que le serveur web fonctionne il faut aussi changer le mode du réseau 
+                        donc de nat a accès par pont
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-12 text-center">
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="configuration.html" class="btn btn-outline-secondary px-4">
+                        ← Configuration
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-3 mt-4">
+        <div class="container text-center">
+            <p class="mb-0">SAE1.03 WEB</p>
+            <small>Tous droits réservés &copy; 2025</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
